@@ -105,43 +105,39 @@ Esta arquitectura permite:
   "Audience": "AuthServiceUsers",
   "ExpiresInMinutes": 60
 }
-
-En producción, estos valores deben almacenarse en variables de entorno.
+```
+**Nota:** En producción, estos valores deben almacenarse en variables de entorno.
 
 ---
 
 ## Base de datos
 
-El proyecto utiliza Entity Framework Core con SQL Server para la persistencia de datos.
+El proyecto utiliza **Entity Framework Core** con **SQL Server** para la persistencia de datos.
 
-Migraciones
+### Migraciones 
 
-Desde la Package Manager Console de Visual Studio:
+Desde la **Package Manager Console** de Visual Studio:
 
+```powershell
 Add-Migration InitialCreate
 Update-Database
+```
 
 Esto crea las tablas necesarias para:
 
-Usuarios
-
-Refresh Tokens
-
-Historial de migraciones de EF Core
+**Usuarios**
+**Refresh Tokens**
+**Historial de migraciones de EF Core**
 
 ---
 
 ## Ejecución
 
-1. Clonar el repositorio
-
-2. Configurar la cadena de conexión en appsettings.json
-
-3. Ejecutar las migraciones desde la consola
-
-4. Ejecutar el proyecto
-
-5. Probar los endpoints desde Swagger
+1. **Clonar el repositorio**
+2. **Configurar la cadena de conexión** en `appsettings.json`
+3. **Ejecutar las migraciones** desde la consola
+4. **Ejecutar el proyecto**
+5. **Probar los endpoints** desde Swagger
 
 ---
 
@@ -149,35 +145,26 @@ Historial de migraciones de EF Core
 
 Este proyecto fue creado para demostrar:
 
-diseño backend profesional
-
-arquitectura limpia
-
-autenticación moderna y segura
-
-buenas prácticas en .NET
-
-código entendible y mantenible
-
-Es ideal como proyecto de portafolio o base para sistemas más grandes.
+**Diseño backend profesional**
+**Arquitectura limpia**
+**Autenticación moderna y segura**
+**Buenas prácticas en .NET**
+**Código entendible y mantenible**
 
 ---
 
 ## Autor
 
-Desarrollado por Daniel Salcedo
-Ingeniero en Ciencias Computacionales
+**Desarrollado por Daniel Salcedo**
+*Ingeniero en Ciencias Computacionales*
 
 ---
 
 ## Notas finales
 
-Este Auth Service puede integrarse fácilmente con:
+Este **Auth Service** puede integrarse fácilmente con:
 
-microservicios
-
-APIs externas
-
-API Gateways
-
-sistemas frontend (Angular, React, mobile)
+**Microservicios**
+**APIs externas**
+**API Gateways**
+**Sistemas frontend** (Angular, React, mobile)
